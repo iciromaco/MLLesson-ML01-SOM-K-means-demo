@@ -1,0 +1,6 @@
+{
+  "name": "K-Means Lab",
+  "description": "ブラウザ上でローカルに動作するインタラクティブなk-means法クラスタリング学習デモ。ボロノイ領域、重心移動軌跡、ステップ実行、エルボー法分析をリアルタイムで可視化します。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
